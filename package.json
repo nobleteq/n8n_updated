@@ -1,0 +1,15 @@
+
+{
+  "name": "n8n-updated-render",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "N8N_PORT=$PORT N8N_LISTEN_ADDRESS=0.0.0.0 n8n start"
+  },
+  "dependencies": {
+    "n8n": "2.50.12"
+  }
+}
